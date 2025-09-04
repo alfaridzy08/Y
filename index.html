@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untuk Yang Tercinta</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(to right, #ff9a9e, #fad0c4);
+            color: #333;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            margin-top: 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            color: #ff6b6b;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        
+        .heart {
+            color: #ff6b6b;
+            animation: pulse 1.5s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+        
+        .love-letter {
+            line-height: 1.8;
+            font-size: 1.1rem;
+            text-align: justify;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .gallery-item {
+            width: 150px;
+            height: 150px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+        
+        .gallery-item:hover {
+            transform: scale(1.05);
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .quotes {
+            margin: 30px 0;
+            text-align: center;
+        }
+        
+        .quote {
+            font-style: italic;
+            color: #ff6b6b;
+            margin: 15px 0;
+            padding: 15px;
+            border-left: 3px solid #ff6b6b;
+            background: #fff;
+            border-radius: 0 10px 10px 0;
+        }
+        
+        .countdown {
+            text-align: center;
+            margin: 30px 0;
+            padding: 20px;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .countdown-text {
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            color: #ff6b6b;
+        }
+        
+        .timer {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #ff6b6b;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #fff;
+            font-size: 1rem;
+        }
+        
+        button {
+            background: #ff6b6b;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: all 0.3s;
+            margin: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        button:hover {
+            background: #ff5252;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        .hidden-message {
+            display: none;
+            text-align: center;
+            margin-top: 20px;
+            padding: 20px;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .music-player {
+            text-align: center;
+            margin: 20px 0;
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                padding: 15px;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .gallery-item {
+                width: 120px;
+                height: 120px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Untuk <span class="heart">❤️</span> Kamu <span class="heart">❤️</span></h1>
+            <p>Selamat datang di surga kecilku, tempat dimana cintaku bersemi</p>
+        </header>
+        
+        <div class="love-letter">
+            <p>Sayangku,</p>
+            <p>Setiap hari bersamamu adalah anugerah yang tak terhingga. Senyummu mampu menerangi kegelapanku, tawamu adalah musik terindah di telingaku, dan pelukanmu adalah rumah teraman untuk jiwaku.</p>
+            <p>Terima kasih sudah menjadi bagian dari hidupku, membuat setiap detik berharga, dan mengajariku arti cinta yang sesungguhnya.</p>
+            <p>Aku mungkin tidak sempurna, tapi untukmu, aku akan selalu berusaha menjadi yang terbaik.</p>
+            <p>Dengan semua cinta,<br>Yang selalu memikirkanmu</p>
+        </div>
+        
+        <div class="music-player">
+            <p>Dengarkan lagu romantis untuk kita</p>
+            <audio controls>
+                <source src="https://cdn.pixabay.com/download/audio/2022/01/20/audio_d16737f811.mp3?filename=soft-sweet-romantic-background-music-6446.mp3" type="audio/mpeg">
+                Browser Anda tidak mendukung elemen audio.
+            </audio>
+        </div>
+        
+        <div class="quotes">
+            <h2>Quote Cinta Kita</h2>
+            <div class="quote">"Cinta bukan tentang seberapa banyak kamu memberi, tapi tentang seberapa tulus kamu mencinta."</div>
+            <div class="quote">"Bersamamu, aku menemukan rumah yang tidak pernah aku ketahui milikku."</div>
+            <div class="quote">"Jika aku tahu apa itu cinta, itu karena kamu."</div>
+        </div>
+        
+        <div class="gallery">
+            <!-- Gambar placeholder untuk galeri -->
+            <div class="gallery-item" style="background: #ff9a9e;"></div>
+            <div class="gallery-item" style="background: #fad0c4;"></div>
+            <div class="gallery-item" style="background: #ff6b6b;"></div>
+            <div class="gallery-item" style="background: #ff9a9e;"></div>
+        </div>
+        
+        <div class="countdown">
+            <div class="countdown-text">Sudah berapa lama kita bersama:</div>
+            <div class="timer" id="timer">0 hari, 0 jam, 0 menit, 0 detik</div>
+        </div>
+        
+        <div style="text-align: center;">
+            <button onclick="showMessage()">Klik untuk kejutan</button>
+        </div>
+        
+        <div id="hidden-message" class="hidden-message">
+            <h2>Aku mencintaimu!</h2>
+            <p>Terima kasih sudah menjadi cahaya dalam hidupku. Aku berjanji akan selalu menyayangimu sekarang dan selamanya.</p>
+        </div>
+    </div>
+    
+    <footer>
+        <p>Dibuat dengan <span class="heart">❤️</span> untuk yang tersayang | © 2023</p>
+    </footer>
+
+    <script>
+        // Timer untuk menghitung durasi hubungan
+        function updateTimer() {
+            // Ganti dengan tanggal mulai hubungan kalian
+            const startDate = new Date('2023-01-01');
+            const now = new Date();
+            const diff = now - startDate;
+            
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+            
+            document.getElementById('timer').innerHTML = `${days} hari, ${hours} jam, ${minutes} menit, ${seconds} detik`;
+        }
+        
+        setInterval(updateTimer, 1000);
+        updateTimer();
+        
+        // Fungsi untuk menampilkan pesan tersembunyi
+        function showMessage() {
+            const message = document.getElementById('hidden-message');
+            if (message.style.display === 'none' || message.style.display === '') {
+                message.style.display = 'block';
+                
+                // Animasi konfeti sederhana
+                for (let i = 0; i < 50; i++) {
+                    createHeart();
+                }
+            } else {
+                message.style.display = 'none';
+            }
+        }
+        
+        // Membuat efek hati jatuh
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.innerHTML = '❤️';
+            heart.style.position = 'fixed';
+            heart.style.fontSize = (Math.random() * 20 + 10) + 'px';
+            heart.style.left = (Math.random() * window.innerWidth) + 'px';
+            heart.style.top = '-50px';
+            heart.style.opacity = Math.random();
+            heart.style.animation = `fall ${Math.random() * 3 + 2}s linear`;
+            
+            document.body.appendChild(heart);
+            
+            // Hapus elemen setelah animasi selesai
+            setTimeout(() => {
+                heart.remove();
+            }, 5000);
+        }
+        
+        // Tambahkan style untuk animasi jatuh
+        const style = document.createElement('style');
+        style.innerHTML = `
+            @keyframes fall {
+                to {
+                    transform: translateY(${window.innerHeight}px) rotate(360deg);
+                    opacity: 0;
+                }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>
